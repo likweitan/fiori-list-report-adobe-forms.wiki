@@ -1,7 +1,6 @@
 In this exercise, you will create an ABAP package and database table. In your database table you will define all important fields. To fill all your database table fields, you will create an ABAP class and run it. With the transactional UI services you will be able to define all your UI services in one step. This includes the data model, projection view, service definition and service binding. Afterwards you will check your Travel application with the SAP Fiori elements preview.
 
-## Step 1
-### Create Database Table
+## Step 1: Create Database Table
 Create a database tabletable to store the Travel data.A Travel entity defines general travel data, such as the agency ID or customer ID, overall status of the travel booking, and the price of travel.
 
 1. Right-click on your ABAP package `ZRAP100_###` and select New > Other ABAP Repository Object from the context menu.
