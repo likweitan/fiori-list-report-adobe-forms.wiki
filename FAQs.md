@@ -10,3 +10,31 @@ server:
       configuration:
         ignoreCertError: true # If set to true, certificate errors will be ignored. E.g. self-signed certificates will be accepted
 ```
+
+## Disable object page
+
+In `manifest.json` file, delete the section `pages`.
+```yaml
+"pages": {
+      "ListReport|zsac_i_po_header": {
+        "entitySet": "zsac_i_po_header",
+        "component": {
+          "name": "sap.suite.ui.generic.template.ListReport",
+          "list": true,
+          "settings": {
+            "condensedTableLayout": true,
+            "smartVariantManagement": true,
+            "enableTableFilterInPageVariant": true,
+            "filterSettings": {
+              "dateSettings": {
+                "useDateRange": true
+              }
+            }
+          }
+        },
+        "pages": { }
+          }
+        }
+      }
+    }
+```
