@@ -46,3 +46,17 @@ define table zrap100_atrav### {
 }    
 ```
 6. Save and activate the changes.
+
+## Step 2: Create Interface View
+
+## Step 3: Create Interface View
+
+## Step 4: Create Interface View
+
+## Step 5: Create Class
+
+## Step 6: Create Service Definition
+
+## Step 7: Create Service Definition
+
+## Step 8: Create Service Definition
