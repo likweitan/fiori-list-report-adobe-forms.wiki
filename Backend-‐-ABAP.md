@@ -45,7 +45,7 @@ define table zrap100_atrav### {
   last_changed_at       : abp_lastchange_tstmpl; 
 }    
 ```
-6. Save and activate the changes.
+6. Save ![image](https://github.com/user-attachments/assets/6c931856-9f64-4766-b6f0-8a466d700938) and activate ![image](https://github.com/user-attachments/assets/d41b8e90-afeb-43a6-a190-1f3418305e81) the changes.
 
 ## Step 2: Create Interface View
 
